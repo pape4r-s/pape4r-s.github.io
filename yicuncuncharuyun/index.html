@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一寸寸插入云樱_云樱深度解析_云樱文化品牌_内容创作</title>
+<meta name="description" content="一寸寸插入云樱品牌官方网站，专注云樱文化解析、原创内容与制作工艺，分享云樱主题作品、人物故事与行业观察。">
+<meta name="keywords" content="一寸寸插入云樱,云樱,云樱文化,云樱内容">
+<meta property="og:title" content="一寸寸插入云樱_云樱深度解析_云樱文化品牌">
+<meta property="og:description" content="一寸寸插入云樱品牌官方网站，专注云樱文化解析、原创内容与制作工艺。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-2:#b0418a;
+  --accent:#f2a65a;
+  --ink:#171823;
+  --ink-2:#3a3b4d;
+  --muted:#6d6f85;
+  --line:#e3e4f0;
+  --bg:#f6f6fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(23,24,35,.08);
+  --shadow-lg:0 18px 45px rgba(91,75,214,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand);
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow-lg);
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#efedff;color:var(--brand)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(176,65,138,.30),transparent 60%),
+    radial-gradient(760px 420px at 6% 8%,rgba(91,75,214,.32),transparent 62%),
+    linear-gradient(160deg,#1d1b3a 0%,#2a2456 45%,#3a2a63 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,6rem) 0 clamp(3.2rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(242,166,90,.22),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffd9a3;border:1px solid rgba(255,217,163,.4);
+  padding:.32rem .8rem;border-radius:999px;background:rgba(255,255,255,.06);
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.28;margin:1rem 0 .9rem;letter-spacing:.01em;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffcf94}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#dcdaee;max-width:46ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8f6b);color:#2a1b12;box-shadow:0 10px 24px rgba(242,166,90,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(242,166,90,.42)}
+.btn-ghost{background:rgba(255,255,255,.09);color:#fff;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#b9b6d4}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 30px 60px rgba(10,8,30,.45);
+  transform:rotate(1.2deg);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.4rem 1.1rem .9rem;font-size:.82rem;color:#f0eefb;
+  background:linear-gradient(transparent,rgba(15,12,35,.82));
+}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.2em;color:var(--brand);
+  font-weight:800;text-transform:uppercase;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+h3{font-size:1.12rem;margin:0 0 .55rem;font-weight:700}
+.sub{color:var(--muted);margin:0;font-size:1rem}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pillar{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfc9f7}
+.pillar .num{
+  width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efedff,#f7e6f2);color:var(--brand);font-weight:800;
+  margin-bottom:.85rem;
+}
+.pillar p{color:var(--ink-2);margin:0;font-size:.96rem}
+
+/* filter + works */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,75,214,.28)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .9rem;min-width:min(320px,100%)}
+.search-box input{border:0;outline:0;background:transparent;font-size:.92rem;flex:1;padding:.35rem 0;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:700}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.8rem;left:.8rem;
+  background:rgba(23,24,35,.74);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.26rem .7rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffeef4;border-color:#f2a0bd;color:#b02a5e}
+.act.saved{background:#eef6ff;border-color:#9fc4f2;color:#1f5fa8}
+.act:active{transform:scale(.96)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* detail strip */
+.detail{background:linear-gradient(120deg,#24204a,#3d2a63);color:#fff}
+.detail h2{color:#fff}
+.detail .sub{color:#c6c2e2}
+.detail-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.detail figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.2);box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.detail figure img{aspect-ratio:4/3;object-fit:cover}
+.detail-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.detail-list li{display:flex;gap:.8rem;font-size:.96rem;color:#dedbf2}
+.detail-list .mk{
+  flex:0 0 26px;height:26px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(242,166,90,.2);color:#ffcf94;font-size:.78rem;font-weight:800;margin-top:.2rem;
+}
+
+/* story / quote */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:1.6rem}
+.story{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem;position:relative;
+}
+.story::before{
+  content:"“";position:absolute;top:.2rem;right:1rem;
+  font-size:3.4rem;line-height:1;color:#eceafa;font-weight:800;
+}
+.story p{margin:0;color:var(--ink-2);font-size:.96rem}
+.story .who{margin-top:.9rem;font-size:.85rem;color:var(--brand);font-weight:700}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .label{font-size:.78rem;letter-spacing:.14em;color:var(--brand-2);font-weight:800}
+.step h3{margin:.45rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px;margin:0 auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button.q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.qa button.q:hover{color:var(--brand)}
+.qa .icon{font-size:1.3rem;color:var(--brand);transition:transform .22s;line-height:1}
+.qa.open .icon{transform:rotate(45deg)}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.qa.open .a{max-height:340px;padding-bottom:1.1rem}
+.qa .a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#efedff,#f9eaf4);
+  border:1px solid #dcd6f8;border-radius:24px;
+  padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:180px;border:1px solid #cfc8f3;border-radius:12px;
+  padding:.8rem 1rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.subscribe button{border:0;border-radius:12px;padding:.8rem 1.5rem;font-weight:700;background:var(--brand);color:#fff;box-shadow:var(--shadow-lg)}
+.subscribe button:hover{background:#4b3cc4}
+.form-msg{margin:.7rem 0 0;font-size:.88rem;color:#2f7a4d;font-weight:600;min-height:1.2rem}
+
+/* footer */
+footer{background:#1b1a2e;color:#c3c1d8;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;font-weight:700}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a:hover{color:#ffcf94}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8d8aa8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+.foot-logo{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,120%);
+  background:#1b1a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.3);
+  z-index:99;opacity:0;transition:transform .3s,opacity .3s;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0);opacity:1}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.72rem .9rem;font-size:.98rem}
+  .hero-grid,.detail-grid,.subscribe{grid-template-columns:1fr}
+  .hero-visual{order:-1;transform:none}
+  .pillars,.works,.story-grid,.process{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="一寸寸插入云樱 首页">
+      <span class="dot">云樱</span>
+      <span>一寸寸插入云樱</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#concept">云樱理念</a></li>
+      <li><a href="#works">云樱作品</a></li>
+      <li><a href="#craft">制作工艺</a></li>
+      <li><a href="#story">云樱故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入云樱</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">云樱文化 · 原创内容品牌</span>
+        <h1>一寸寸插入云樱，<em>让每一层叙事都落在实处</em></h1>
+        <p class="lead">一寸寸插入云樱是一个围绕云樱文化展开的原创内容与制作品牌。我们以缓慢、克制、可验证的方式推进每一个云樱项目：从素材采集到结构打磨，从视觉表达到长期维护，云樱的每一寸细节都由团队反复推敲。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览云樱作品</a>
+          <a class="btn btn-ghost" href="#concept">了解云樱理念</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>128</b><span>云樱主题策划项目</span></li>
+          <li><b>46</b><span>长期合作创作者</span></li>
+          <li><b>9 年</b><span>云樱内容深耕时长</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1000&q=80" alt="淡粉色樱花盛开的枝条，象征云樱品牌的视觉基调" loading="eager" width="1000" height="750">
+        <figcaption>云樱的视觉基调：柔和的粉紫与层次分明的光感，构成品牌识别核心。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Concept · 云樱理念</p>
+        <h2>一寸寸插入云樱，是一种节奏，也是一种标准</h2>
+        <p class="sub">“插入”不是速度的炫耀，而是对位置的精确判断。云樱品牌的全部内容，都建立在可复现的工序与可追溯的来源之上。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="num">01</div>
+          <h3>分层构建的云樱结构</h3>
+          <p>每一份云樱内容都从骨架开始：先确定章节逻辑，再逐层加入画面、配文与声音。一寸寸插入云樱，意味着每一层都能被单独检查、单独替换，不会因为局部修改而破坏整体秩序。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">02</div>
+          <h3>克制的云樱美学</h3>
+          <p>云樱品牌坚持低饱和、高留白与柔光处理。我们避免过度修饰，让樱色成为画面中的线索而非噪音。视觉上的“少”，是为了让读者在浏览云樱内容时保持稳定的注意力。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">03</div>
+          <h3>长期可维护的云樱资产</h3>
+          <p>云樱项目交付的不只是成品，还包括源文件、字段命名规范与更新说明。三个月后、一年后仍能顺利接手，是我们判断云樱内容质量的重要标准之一。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">04</div>
+          <h3>真实的云樱田野记录</h3>
+          <p>我们的云樱选题来自长期的实地走访与档案整理，而非临时拼接的资料。每一处引用都会标注来源与时间，让云樱的叙述经得起复核。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">05</div>
+          <h3>协作友好的云樱流程</h3>
+          <p>从需求梳理到阶段交付，云樱团队使用统一的看板与节点命名。客户可以随时看到进度，也能在关键节点提出调整，避免后期返工。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">06</div>
+          <h3>可被检索的云樱内容</h3>
+          <p>云樱内容在发布前会完成语义结构与描述规范检查，确保标题层级、图片说明与页面摘要彼此一致，便于读者与搜索引擎准确理解主题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Works · 云樱作品</p>
+        <h2>云樱作品集：按主题筛选与关键词检索</h2>
+        <p class="sub">点击标签筛选云樱主题，或在搜索框中输入关键词，快速定位相关的云樱项目。喜欢或收藏的作品会有即时状态反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按云樱主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部云樱</button>
+          <button class="chip" data-filter="影像" aria-pressed="false">云樱影像</button>
+          <button class="chip" data-filter="文献" aria-pressed="false">云樱文献</button>
+          <button class="chip" data-filter="工艺" aria-pressed="false">云樱工艺</button>
+          <button class="chip" data-filter="人物" aria-pressed="false">云樱人物</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索云樱作品关键词…" aria-label="搜索云樱作品">
+          <button type="submit">检索</button>
+        </form>
+      </div>
+
+      <div class="works" id="worksGrid">
+        <article class="card" data-tags="影像" data-title="云樱影像 春日花瓣流转记录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="云樱影像项目中的樱花特写画面" loading="lazy" width="800" height="500">
+            <span class="tag">云樱影像</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱影像 · 春日花瓣流转记录</h3>
+            <p>以低速镜头记录樱花由绽到落的过程，配合环境声采集，形成一段关于云樱季节感的完整影像叙述。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="126" aria-label="点赞该云樱作品">♡ <span>126</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文献" data-title="云樱文献 花期档案整理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="云樱文献档案室内整理的纸质资料与笔记" loading="lazy" width="800" height="500">
+            <span class="tag">云樱文献</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱文献 · 花期档案整理</h3>
+            <p>整理十二处观测点的云樱花期记录，统一字段格式，输出可检索的年度对照表，为后续研究提供依据。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="88" aria-label="点赞该云樱作品">♡ <span>88</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工艺" data-title="云樱工艺 纹理与印刷试验">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="云樱工艺项目的纸张纹理与印刷试验样张" loading="lazy" width="800" height="500">
+            <span class="tag">云樱工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱工艺 · 纹理与印刷试验</h3>
+            <p>围绕云樱主题纸张的肌理与油墨叠色进行多轮打样，最终确定三组适用于小批量印刷的工艺参数。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="64" aria-label="点赞该云樱作品">♡ <span>64</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物" data-title="云樱人物 采编手记访谈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="云樱人物栏目中对长期记录者的访谈场景" loading="lazy" width="800" height="500">
+            <span class="tag">云樱人物</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱人物 · 采编手记访谈</h3>
+            <p>与三位长期记录花期的采编者对谈，聊他们如何处理天气变量、如何判断记录是否足够完整。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="143" aria-label="点赞该云樱作品">♡ <span>143</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影像" data-title="云樱影像 夜色灯影短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="云樱影像夜间拍摄的灯火与樱花树影" loading="lazy" width="800" height="500">
+            <span class="tag">云樱影像</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱影像 · 夜色灯影短片</h3>
+            <p>以夜景光线刻画云樱的另一面，短片中保留了自然的晃动与颗粒，让画面更接近现场观看的感受。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="97" aria-label="点赞该云樱作品">♡ <span>97</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工艺" data-title="云樱工艺 排版样册制作">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=800&q=80" alt="云樱工艺样册的内页排版与装订细节" loading="lazy" width="800" height="500">
+            <span class="tag">云樱工艺</span>
+          </div>
+          <div class="card-body">
+            <h3>云樱工艺 · 排版样册制作</h3>
+            <p>从网格设定到纸张选择，样册完整呈现云樱内容的阅读节奏，并附带可供复用的版式模板说明。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="71" aria-label="点赞该云樱作品">♡ <span>71</span></button>
+              <button class="act save" aria-label="收藏该云樱作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="detail">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" style="color:#ffcf94">Craft · 云樱工艺</p>
+        <h2>一寸寸插入云樱的制作工序</h2>
+        <p class="sub">从前期准备到最终发布，云樱团队把流程拆成可核对的节点，每一步都留下记录。</p>
+      </div>
+      <div class="detail-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="云樱工艺制作现场的工作台与工具陈列" loading="lazy" width="1000" height="750">
+        </figure>
+        <div>
+          <h3>把不确定的部分，交给可复核的步骤</h3>
+          <ul class="detail-list">
+            <li><span class="mk">1</span><span>选题校验：确认云樱主题与既有内容不重复，明确差异点与预期表达。</span></li>
+            <li><span class="mk">2</span><span>素材归属：所有图像、声音与引文登记来源与授权状态，逐项存档。</span></li>
+            <li><span class="mk">3</span><span>结构搭建：先确定标题层级与段落顺序，再填入细节，避免信息堆叠。</span></li>
+            <li><span class="mk">4</span><span>成稿复核：由非原作者进行一轮通读，检查前后一致性与可读性。</span></li>
+            <li><span class="mk">5</span><span>发布维护：上线后记录版本号与更新日期，为后续修订保留路径。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Story · 云樱故事</p>
+        <h2>来自云樱团队的现场笔记</h2>
+        <p class="sub">这些笔记记录了我们在一寸寸插入云樱的过程中，遇到的具体判断与取舍。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <p>第一次做云樱记录时，我们拍了两千多张素材，却迟迟不敢定稿。问题不在数量，而在于缺少取舍标准。后来团队约定：每张进入成片的图像都必须回答“它补充了什么信息”，云樱的内容才真正稳定下来。</p>
+          <div class="who">— 云樱影像组</div>
+        </article>
+        <article class="story">
+          <p>花期记录最容易被天气打断。有一次连续降雨，观测点几乎无法拍摄。我们干脆把这段空白保留在档案里，并写下原因。事实证明，缺失本身也是云樱记录的一部分，它提醒读者真实世界的样子。</p>
+          <div class="who">— 云樱文献组</div>
+        </article>
+        <article class="story">
+          <p>样册的用纸试验做了七轮。最后选定的纸并不最贵，但它的吸墨速度和色泽最接近我们想要的云樱质感。工艺的选择不是追求复杂，而是让材料服务于表达。</p>
+          <div class="who">— 云樱工艺组</div>
+        </article>
+        <article class="story">
+          <p>访谈中最常被问到的是“为什么做得这么慢”。我们回答：慢下来的时间，都花在确认上了。云樱愿意把速度换成可靠性，因为读者会记住内容是否经得起再看一次。</p>
+          <div class="who">— 云樱人物栏目</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Process · 合作流程</p>
+        <h2>与云樱合作，只需要四个清晰节点</h2>
+        <p class="sub">无论是一次性的云樱项目，还是长期的云樱内容维护，我们都按同样的节奏推进。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <div class="label">STEP 01</div>
+          <h3>需求对齐</h3>
+          <p>明确云樱主题的范围、受众与交付形式，列出不可妥协的约束条件，形成一份可执行的启动说明。</p>
+        </article>
+        <article class="step">
+          <div class="label">STEP 02</div>
+          <h3>方案确认</h3>
+          <p>提供结构草案与视觉方向，包含云樱内容的分层说明与关键素材清单，双方在开工前完成确认。</p>
+        </article>
+        <article class="step">
+          <div class="label">STEP 03</div>
+          <h3>制作推进</h3>
+          <p>按节点交付阶段成果，每次交付附带改动说明与待确认项，确保云樱项目始终处于可控状态。</p>
+        </article>
+        <article class="step">
+          <div class="label">STEP 04</div>
+          <h3>交付维护</h3>
+          <p>交付成品、源文件与维护文档，约定后续更新方式，让云樱内容在时间里保持可读与可用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <p class="eyebrow">FAQ · 常见问答</p>
+        <h2>关于云樱的常见问题</h2>
+        <p class="sub">点击问题展开答案，了解更多关于一寸寸插入云樱的工作方式。</p>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button class="q" aria-expanded="false">“一寸寸插入云樱”具体指什么？<span class="icon">+</span></button>
+          <div class="a"><p>它描述的是云樱团队的工作节奏：不追求一次性堆叠全部信息，而是按层级逐段构建内容。每一层完成后都要经过检查，确认位置、语气与来源无误，再进入下一层。这样做能显著降低整体返工的概率。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">云樱项目一般需要多长周期？<span class="icon">+</span></button>
+          <div class="a"><p>小型云樱主题内容通常在两到三周内完成，包含需求对齐、草案确认与一次修订；涉及实地采集或多个参与方的云樱项目，周期会延长至六到十周。具体排期会在启动说明中列明关键节点。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">云樱内容会保留原始素材吗？<span class="icon">+</span></button>
+          <div class="a"><p>会。云樱团队在项目结束时会整理一份素材清单，记录来源、授权状态与处理方式，并与成稿一并交付。长期维护的项目还会按季度更新清单，方便后续调用与核查。</p></div>
+        </div>
+        <div class="qa">
+          <button class="q" aria-expanded="false">如何参与云樱的长期记录计划？<span class="icon">+</span></button>
+          <div class="a"><p>长期记录计划面向有持续观察习惯的创作者与机构开放。参与者需要承诺按统一格式提交记录，并接受定期的格式复核。你可以通过页面下方的联系入口提交申请，我们会安排一次沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <p class="eyebrow">Join · 加入云樱</p>
+          <h2>订阅云樱通讯，获取最新项目与活动信息</h2>
+          <p class="sub">每月一封，内容包含云樱作品更新、工艺笔记与线下交流安排。我们会妥善保管你的邮箱，不做第三方共享。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅云樱</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">一寸寸插入云樱</div>
+        <p style="font-size:.9rem;margin:0;color:#a9a6c4">云樱文化原创内容与制作品牌，专注云樱主题的深度解析、影像记录与工艺实践。</p>
+      </div>
+      <div>
+        <h4>云樱板块</h4>
+        <ul>
+          <li><a href="#concept">云樱理念</a></li>
+          <li><a href="#works">云樱作品</a></li>
+          <li><a href="#craft">云樱工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>云樱内容</h4>
+        <ul>
+          <li><a href="#story">云樱故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入云樱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系云樱</h4>
+        <ul>
+          <li><a href="#join">合作咨询</a></li>
+          <li><a href="#works">作品检索</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一寸寸插入云樱 · 云樱文化品牌官方网站</span>
+      <span>云樱内容持续更新中 · 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"一寸寸插入云樱",
+  "description":"一寸寸插入云樱，专注云樱文化解析、原创内容与制作工艺的云樱品牌官方网站。",
+  "url":"https://www.yuncong-brand.example/",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "knowsAbout":["云樱","云樱文化","云樱影像","云樱工艺","云樱文献"],
+  "slogan":"一寸寸插入云樱，让每一层叙事都落在实处"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一寸寸插入云樱",
+  "url":"https://www.yuncong-brand.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yuncong-brand.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  // 主题筛选 + 关键词检索
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#worksGrid .card'));
+  var emptyBox=document.createElement('div');
+  emptyBox.className='empty';
+  emptyBox.textContent='没有找到匹配的云樱作品，试试更换关键词或切换主题标签。';
+  var currentFilter='all',currentQuery='';
+
+  function applyFilters(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.dataset.tags||'';
+      var title=(card.dataset.title||'')+' '+card.textContent;
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchQuery=title.toLowerCase().indexOf(currentQuery.toLowerCase())>-1;
+      var show=matchTag&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(visible===0){
+      if(!emptyBox.parentNode)document.getElementById('worksGrid').appendChild(emptyBox);
+    }else if(emptyBox.parentNode){
+      emptyBox.parentNode.removeChild(emptyBox);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilters();
+      showToast('已切换至「'+chip.textContent+'」云樱主题');
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim();
+    applyFilters();
+    var count=cards.filter(function(c){return c.style.display!=='none';}).length;
+    showToast(currentQuery?'找到 '+count+' 个与「'+currentQuery+'」相关的云樱作品':'已显示全部云樱作品');
+  });
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value.trim();
+    applyFilters();
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('#worksGrid .act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      showToast(liked?'已为这件云樱作品点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('#worksGrid .act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到你的云樱清单':'已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.qa .q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var qa=btn.parentNode;
+      var open=qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 订阅表单反馈
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('subEmail').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.style.color='#b02a5e';
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.style.color='#2f7a4d';
+    subMsg.textContent='订阅成功，云樱通讯将在下一期发送给你。';
+    subForm.reset();
+    showToast('已成功订阅云樱通讯');
+  });
+
+  // 回到顶部
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+    showToast('已回到页面顶部');
+  });
+})();
+</script>
+</body>
+</html>
